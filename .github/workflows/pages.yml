@@ -24,6 +24,9 @@ jobs:
       - name: Get the code
         uses: actions/checkout@v4
 
+      - name: Make the app icons
+        run: python3 tools/make_icons.py
+
       - name: Set up GitHub Pages
         uses: actions/configure-pages@v5
 
