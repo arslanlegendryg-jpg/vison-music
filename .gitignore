@@ -1,0 +1,9 @@
+node_modules/
+www/
+android/
+ios/
+server.log
+shot-home.png
+shot-install.png
+shot-playing.png
+.DS_Store
