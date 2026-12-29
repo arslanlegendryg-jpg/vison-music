@@ -1,0 +1,12 @@
+{
+  "appId": "com.visonmusic.app",
+  "appName": "Vison Music",
+  "webDir": "www",
+  "backgroundColor": "#05060e",
+  "android": {
+    "backgroundColor": "#05060e"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
